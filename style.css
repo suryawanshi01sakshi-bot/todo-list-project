@@ -1,0 +1,256 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #100d25;
+    min-height: 100vh;
+    color: white;
+}
+
+.app {
+    min-height: 100vh;
+    background:
+      radial-gradient(circle at 15% 20%, #39266b 0%, transparent 35%),
+      radial-gradient(circle at 85% 80%, #25265b 0%, transparent 35%),
+      #100d25;
+    padding: 25px 8%;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #c5a6ff;
+}
+
+.status {
+    font-size: 13px;
+    color: #a8e6c1;
+    background: #203b35;
+    padding: 10px 16px;
+    border-radius: 30px;
+}
+
+.container {
+    max-width: 750px;
+    margin: 65px auto 30px;
+}
+
+.welcome {
+    margin-bottom: 35px;
+}
+
+.tag {
+    color: #b99aff;
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.welcome h1 {
+    font-size: clamp(40px, 7vw, 65px);
+    line-height: 1.15;
+    margin: 15px 0;
+    color: white;
+}
+
+.welcome h1 span {
+    color: #a77bff;
+}
+
+.welcome p {
+    color: #aaa4c2;
+    font-size: 15px;
+}
+
+.task-section {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.14);
+    padding: 30px;
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+}
+
+h2 {
+    font-size: 22px;
+    margin-bottom: 22px;
+}
+
+h2 span {
+    color: #b99aff;
+}
+
+.input-box {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.input-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 15px;
+    border: 1px solid #51456d;
+    border-radius: 10px;
+    background: #211b39;
+    color: white;
+    outline: none;
+    font-size: 14px;
+}
+
+.input-box input:focus {
+    border-color: #a77bff;
+    box-shadow: 0 0 10px #a77bff44;
+}
+
+.input-box input::placeholder {
+    color: #928ba8;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#addBtn {
+    padding: 14px 20px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #a77bff, #7650df);
+    color: white;
+    font-weight: bold;
+}
+
+#addBtn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 18px #a77bff55;
+}
+
+.list-heading {
+    display: flex;
+    justify-content: space-between;
+    color: #a8a0c0;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.live {
+    color: #85e3b0;
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    margin-bottom: 12px;
+    border: 1px solid #39304f;
+    border-radius: 12px;
+    background: #211b39;
+    transition: 0.3s;
+}
+
+li:hover {
+    border-color: #9b7be2;
+    transform: translateX(3px);
+}
+
+li span {
+    flex: 1;
+    overflow-wrap: anywhere;
+    color: #eeeafa;
+    font-size: 14px;
+}
+
+li span.completed {
+    color: #8c87a0;
+    text-decoration: line-through;
+}
+
+li input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #a77bff;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.delete-btn {
+    background: #482331;
+    color: #ff9aa8;
+    padding: 9px 12px;
+    border-radius: 7px;
+    font-size: 12px;
+}
+
+.delete-btn:hover {
+    background: #d94360;
+    color: white;
+}
+
+.footer {
+    border-top: 1px solid #39304f;
+    padding-top: 20px;
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    color: #aaa4c2;
+    font-size: 12px;
+}
+
+.bottom {
+    text-align: center;
+    color: #817995;
+    font-size: 12px;
+    padding: 25px;
+}
+
+@media (max-width: 550px) {
+    .app {
+        padding: 15px;
+    }
+
+    .container {
+        margin-top: 45px;
+    }
+
+    .task-section {
+        padding: 20px;
+    }
+
+    .input-box {
+        flex-direction: column;
+    }
+
+    #addBtn {
+        width: 100%;
+    }
+
+    .footer {
+        flex-direction: column;
+    }
+
+    header {
+        gap: 10px;
+    }
+}

@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow - Smart To Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app">
+
+        <header>
+            <div class="logo">✦ TaskFlow</div>
+            <span class="status">● Stay Productive</span>
+        </header>
+
+        <main class="container">
+
+            <div class="welcome">
+                <span class="tag">YOUR PERSONAL WORKSPACE</span>
+                <h1>Make Today<br>Count<span>.</span></h1>
+                <p>Organize your day, focus on what matters.</p>
+            </div>
+
+            <div class="task-section">
+
+                <h2>My Tasks <span>✦</span></h2>
+
+                <div class="input-box">
+                    <input
+                        type="text"
+                        id="taskInput"
+                        placeholder="What needs to be done?"
+                    >
+                    <button id="addBtn">+ Add Task</button>
+                </div>
+
+                <div class="list-heading">
+                    <span>YOUR TASK LIST</span>
+                    <span class="live">LIVE</span>
+                </div>
+
+                <ul id="taskList"></ul>
+
+                <div class="footer">
+                    <p id="taskCount">Total Tasks: 0</p>
+                    <span>Small steps. Big achievements.</span>
+                </div>
+
+            </div>
+
+        </main>
+
+        <footer class="bottom">
+            Made with ♥ | TaskFlow 2026
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
